@@ -1,32 +1,39 @@
-# Hi, I'm Mayn 👋
+# Hi, I'm Mayn
 
-I like building things that are useful, and things that feel like places: AI agents with graph memory, a local-first music player, and a pixel-art town that doubles as my website. Currently digging into **Go**.
+<p align="center">
+  <b>苦修成仙山</b><br>
+  <i>Cultivate Diligently, Become Immortal Mountain</i><br>
+  <sub>from the web novel <a href="https://www.qidian.com/book/1026562582/">顶级气运，悄悄修炼千年</a> (Top Tier Providence: Secretly Cultivate for a Thousand Years)</sub>
+</p>
 
-[![The isometric pixel-art town from Mayn's World](https://raw.githubusercontent.com/Mayn18/Mayn-s-World/main/docs/screenshots/01-complete-town.png)](https://github.com/Mayn18/Mayn-s-World)
+A fresher at the very bottom of the cultivation ladder: day job by necessity, learning all kinds of new stuff by choice. No breakthroughs announced yet, but the grinding continues.
 
-## ⭐ Featured projects
+- **Current training:** Go, plus whatever shiny new thing wanders past
+- **Under construction:** my own website, [Mayn's World](https://github.com/Mayn18/Mayn-s-World)
 
-### 🕸️ [Relay](https://github.com/Mayn18/Relay)
+## Featured projects
+
+### [Relay](https://github.com/Mayn18/Relay)
 A support desk where two AI agents share one graph memory. Built for **Graph Hacks** (Agent Memory and Coordination). [Watch the demo](https://github.com/Mayn18/Relay/raw/refs/heads/main/Media/Demo.mp4)
 
 `Python` `Flask` `FalkorDB` `LLM tool calling` `Docker`
 
-### 🎵 [Anāhata](https://github.com/Mayn18/An-hata) · early development
+### [Anāhata](https://github.com/Mayn18/An-hata) · early development
 A local-first desktop music player with a Rust audio engine, library search and persistent playlists.
 
 `Rust` `Tauri 2` `React` `SQLite`
 
-### 🏰 [Mayn's World](https://github.com/Mayn18/Mayn-s-World) · in progress
+### [Mayn's World](https://github.com/Mayn18/Mayn-s-World) · in progress
 My personal site as a cozy, explorable pixel-art town.
 
 `Go` `React` `TypeScript` `PostgreSQL` `Docker`
 
-### 👓 [Smart Assistive Reader](https://github.com/Mayn18/Smart-Assistive-Device-for-Blind) · prototype
+### [Smart Assistive Reader](https://github.com/Mayn18/Smart-Assistive-Device-for-Blind) · prototype
 An ESP32-CAM and Android app that capture printed text, recognize it on-device and read it aloud.
 
 `Kotlin` `ESP32` `C++` `ML Kit`
 
-## 🧩 More things I've made
+## More projects
 
 | Project | What it is |
 |---|---|
@@ -37,7 +44,7 @@ An ESP32-CAM and Android app that capture printed text, recognize it on-device a
 | [Etch-a-Sketch](https://github.com/Mayn18/Etch-a-sketch) · [demo](https://mayn18.github.io/Etch-a-sketch/) | Browser drawing grid |
 | [Basic Calculator](https://github.com/Mayn18/Basic-Calculator) · [demo](https://mayn18.github.io/Basic-Calculator/) | Retro-styled web calculator |
 
-## 🛠️ Toolbox
+## Tools
 
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
